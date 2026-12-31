@@ -63,14 +63,19 @@ figcaption{font-size:.95rem;font-style:italic;color:#5b4a37;margin-top:10px;line
 .m div{background:#fff8;border-top:3px solid var(--olive);padding:22px 20px}
 .m h3{margin:0 0 .3em;font-weight:500;color:var(--olive);font-size:1.3rem}
 .m p{margin:0;font-size:1rem;line-height:1.55}
+.fam{background:linear-gradient(#f3e7c8,#f8f0dc)}
+.chips{display:flex;flex-wrap:wrap;gap:12px 14px;justify-content:center;margin-top:1.8em}
+.chips span{font-variant:small-caps;letter-spacing:.07em;font-size:1.25rem;padding:.35em 1em;border:1px solid var(--gold);background:#fff9;color:var(--ink);transition:.25s}
+.chips span:hover{background:var(--olive);color:#fff;border-color:var(--olive);transform:translateY(-2px)}
 /* contact */
 .contact{text-align:center;background:linear-gradient(#f3e7c8,#ecdcae)}
+.buy{border-color:var(--olive);color:var(--olive)}.buy:hover{background:var(--olive);color:#fff}
 .contact .btn{border-color:var(--olive);color:var(--olive)}.contact .btn:hover{background:var(--olive);color:#fff}
 footer{background:var(--ink);color:#bfae8a;text-align:center;padding:30px 20px;font-size:.9rem}
 .fade{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s}.fade.on{opacity:1;transform:none}
 @media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.m{grid-template-columns:1fr}nav{gap:14px;font-size:.8rem}.hero{background-attachment:scroll}body{font-size:18px}section{padding:60px 18px}}
 </style></head><body>
-<nav><a href="#storia">La storia</a><a href="#tempo">Il tempo</a><a href="#documenti">I documenti</a><a href="#libro">Il libro</a><a href="#contatti">Contatti</a></nav>
+<nav><a href="#storia">La storia</a><a href="#tempo">Il tempo</a><a href="#documenti">I documenti</a><a href="#libro">Il libro</a><a href="#famiglie">Le famiglie</a><a href="#contatti">Contatti</a></nav>
 
 <header class="hero"><div class="in">
 <div class="kick">Storia di una famiglia del Montefeltro</div>
@@ -78,7 +83,7 @@ footer{background:var(--ink);color:#bfae8a;text-align:center;padding:30px 20px;f
 <div class="sub">Storia della famiglia Giovagnoli</div>
 <div class="rule"></div>
 <div class="kick">dal 1699 a oggi</div>
-<a class="btn" href="#storia">Entra nella storia</a>
+<a class="btn" href="#storia">Entra nella storia</a> <a class="btn" href="https://www.amazon.it/dp/B0HYHF29BM" target="_blank" rel="noopener">Acquista su Amazon</a>
 </div><div class="scroll">&#8964;</div></header>
 
 <section id="storia"><div class="w fade">
@@ -125,12 +130,21 @@ footer{background:var(--ink);color:#bfae8a;text-align:center;padding:30px 20px;f
 <div><h3>Le fonti</h3><p>Oltre cento pagine con le fotografie dei documenti originali e le trascrizioni integrali.</p></div>
 </div>
 <p style="text-align:center;margin-top:2em">Formato A4, 140 pagine a colori, in italiano.</p>
+<p style="text-align:center"><a class="btn buy" href="https://www.amazon.it/dp/B0HYHF29BM" target="_blank" rel="noopener">Acquista su Amazon.it</a></p>
 </div></section>
 
+<section id="famiglie" class="fam"><div class="w fade">
+<div class="orn">&#10086;</div>
+<h2>Il tuo cognome è tra questi?</h2>
+<p class="lead">Le famiglie che incontrerai nel libro</p>
+<p style="text-align:center">Atti di battesimo, testamenti, catasti e registri parrocchiali intrecciano la storia dei Giovagnoli con quella di molte altre famiglie del territorio di Pennabilli e del Montefeltro.</p>
+<div class="chips"><span>Giovagnoli</span><span>Vannucci</span><span>Lizambri</span><span>Cerbara</span><span>Morlani</span><span>Mordini</span><span>Luzi</span><span>Fanchi</span><span>Begni</span><span>Niccolini</span><span>Tognarini</span><span>Maestrini</span><span>Simoncini</span><span>Giardi</span><span>Valli</span><span>Menghi</span></div>
+<p style="text-align:center;margin-top:1.6em">Se riconosci il tuo cognome, forse nel libro c&rsquo;è anche un pezzo della tua storia.</p>
+</div></section>
 <section id="contatti" class="contact"><div class="w fade">
 <div class="orn">&#10086;</div>
 <h2>La ricerca non è chiusa</h2>
-<p>Hai notizie, documenti o fotografie sui Giovagnoli di Villa Maindi? Vuoi una copia del libro? Scrivimi.</p>
+<p>Hai notizie, documenti o fotografie sui Giovagnoli di Villa Maindi? Vuoi una copia del libro? Lo trovi su <a href="https://www.amazon.it/dp/B0HYHF29BM" target="_blank" rel="noopener">Amazon.it</a>. Riconosci il tuo cognome? Scrivimi.</p>
 <a class="btn" href="mailto:mletardi@gmail.com">mletardi@gmail.com</a>
 <p style="margin-top:2em;font-style:italic;color:#6b5a45">Ricerca e testi a cura di Moreno Letardi</p>
 </div></section>
